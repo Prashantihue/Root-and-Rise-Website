@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Root & Rise
+        Discover how Childhood Trauma affects Adult Relationships
+    </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.14.0/cdn/themes/light.css" />
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.14.0/cdn/shoelace-autoloader.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>The Kintsuge Project</h1>
+        <sl-button variant="primary" onclick="document.getElementById('sections in the website').show()">Menu</sl-button>
+    </header>
+
+    <main>
+        <section id="hero" class="scroll-animate">
+            <h2>Discover how childhood trauma shapes your adult relationships.</h2>
+            <sl-alert variant="success" open duration="5000" closable id="welcome-alert">
+                <sl-icon slot="icon" name="heart-fill"></sl-icon>
+                <strong>Reminder: You're doing awesome.</strong>
+            </sl-alert>
+        </section>
+
+        <section id="attachment-styles" class="scroll-animate">
+            <h2>What is Your Attachment Style?</h2>
+            
+            <sl-tab-group id="attachment-tabs">
+                </sl-tab-group>
+        </section>
+
+        <section id="healing-path" class="scroll-animate">
+            <h2>Healing Techniques</h2>
+            <p>A practical framework for healing and moving forward</p>
+
+            <sl-carousel navigation loop id="quote-gallery"> Quote Gallery
+
+                </sl-carousel>
+        </section>
+
+    </main>
+    
+    <sl-dialog label="Sections in the Website" id="sections in the website">
+        <p>Sections</p>
+        <ul>
+            <li><a href="#">What is Attachment Theory?</a></li>
+            <li><a href="#">What are the attachment styles?</a></li>
+            <li><a href="#">Healing Techniques</a></li>
+            <li><a href="#">Resources</a></li>
+        </ul>
+        <sl-button slot="footer" variant="danger" onclick="document.getElementById('sections in the website').hide()">Close</sl-button>
+    </sl-dialog>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

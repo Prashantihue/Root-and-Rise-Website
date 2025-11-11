@@ -1,0 +1,55 @@
+/* basic style */
+body {
+    font-family: sans-serif; /* typography */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f7f5; /* light, serene background */
+    color: #333;
+}
+
+header {
+    background-color: #e6e9e0; /* header color */
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 5%;
+}
+
+section {
+    padding: 80px 0;
+    border-bottom: 1px solid #90f3d3;
+}
+
+/* shoelace component styling */
+sl-tab-group {
+    margin-top: 30px;
+    --sl-color-primary-500: #286c00; 
+}
+
+/* image gallery style */
+sl-carousel {
+    max-width: 1280px;
+    margin: 720x auto;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+sl-carousel-item img {
+    height: 400px; 
+    object-fit: cover;
+}
+
+/* alert style */
+#welcome-alert {
+    max-width: 600px;
+    margin: 20px 0;
+}
